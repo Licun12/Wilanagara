@@ -3,128 +3,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Desa Wilanagara - Luragung, Kuningan</title>
+<title>Desa Wilanagara</title>
 <style>
-*{box-sizing:border-box;font-family:system-ui,sans-serif}
-body{margin:0;background:#f3f6f1;color:#1c2a1c}
-header{background:linear-gradient(135deg,#14532d,#16a34a);color:#fff;padding:36px 20px;text-align:center}
-header h1{margin:0;font-size:32px}
-header p{margin:6px 0 0;opacity:.9}
-nav{position:sticky;top:0;background:#fff;display:flex;gap:8px;overflow-x:auto;padding:10px;box-shadow:0 2px 8px #0002}
-nav a{white-space:nowrap;text-decoration:none;color:#14532d;font-weight:700;background:#dcfce7;padding:8px 14px;border-radius:999px}
-section{padding:20px;max-width:760px;margin:auto}
-.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px #0001}
-h2{color:#14532d}
-.badge{display:inline-block;background:#fef9c3;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
-input,select,textarea{width:100%;padding:12px;margin:6px 0 12px;border:1px solid #ccc;border-radius:10px;font-size:16px}
-button{width:100%;padding:14px;border:0;border-radius:12px;background:#16a34a;color:#fff;font-size:16px;font-weight:800}
-.bar{background:#e5e7eb;border-radius:999px;height:14px;overflow:hidden}
-.bar i{display:block;height:100%;background:#16a34a}
-footer{text-align:center;padding:28px;color:#666}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.num{font-size:26px;font-weight:900;color:#14532d}
+body{font-family:Arial,sans-serif;margin:0;background:#f2f7f0;color:#222}
+header{background:#1b6b3a;color:white;text-align:center;padding:24px 16px}
+header img{width:100%;max-width:560px;border-radius:16px}
+main{max-width:720px;margin:auto;padding:16px}
+.card{background:white;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 8px #0002}
+h1{margin:12px 0 4px} h2{color:#1b6b3a;margin-top:0}
+.kuwu{text-align:center;font-size:20px}
+.kuwu b{font-size:24px;color:#1b6b3a}
+footer{text-align:center;color:#666;padding:24px;font-size:14px}
 </style>
 </head>
 <body>
-
 <header>
-  <img src="images%20(1).jpeg" style="width:100%;max-width:560px;border-radius:16px">
-  <h1>DESA WILANAGARA</h1>
-  <p>Kecamatan Luragung, Kabupaten Kuningan, Jawa Barat</p>
+<img src="images%20(1).jpeg" alt="Kantor Kepala Desa Wilanagara">
+<h1>Desa Wilanagara</h1>
+<p>Kecamatan Luragung, Kabupaten Kuningan</p>
 </header>
-
-<nav>
-  <a href="#profil">Profil</a>
-  <a href="#sejarah">Sejarah</a>
-  <a href="#pengumuman">Pengumuman</a>
-  <a href="#layanan">Layanan Surat</a>
-  <a href="#transparansi">Transparansi</a>
-  <a href="#kontak">Kontak</a>
-</nav>
-
-<section id="profil">
-  <h2>Wilujeng Sumping</h2>
-  <div class="card">
-    <p>Selamat datang di website resmi Desa Wilanagara. Di sini warga bisa melihat pengumuman, jadwal kegiatan, dan memesan layanan surat dari rumah.</p>
-    <div class="grid">
-      <div><div class="num">±3.900</div>Warga</div>
-      <div><div class="num">45581</div>Kode Pos</div>
-    </div>
-  </div>
-</section>
-
-<section id="sejarah">
-  <h2>Sejarah Desa</h2>
-  <div class="card">
-    <p>Menurut cerita sesepuh, Wilanagara berkaitan dengan kunjungan Sunan Gunung Jati ke wilayah Luragung pada akhir abad ke-15.</p>
-    <p>Tempat para wali berkumpul dan bermusyawarah disebut <b>Wali Negara</b>, yang lama-kelamaan berubah pengucapannya menjadi <b>Wilanagara</b>. Di tempat itu berdiri masjid desa dan petilasan <b>Lemah Luhur</b>.</p>
-  </div>
-</section>
-
-<section id="pengumuman">
-  <h2>Pengumuman</h2>
-  <div class="card"><span class="badge">CONTOH</span><h3>Posyandu Bulan Ini</h3><p>Jadwal posyandu balita dan lansia, bawa buku KIA.</p></div>
-  <div class="card"><span class="badge">CONTOH</span><h3>Kerja Bakti</h3><p>Bersih-bersih jalan desa dan saluran air, bawa alat masing-masing.</p></div>
-  <div class="card"><span class="badge">CONTOH</span><h3>Pelayanan Balai Desa</h3><p>Senin sampai Jumat, pukul 08.00-14.00 WIB.</p></div>
-</section>
-
-<section id="layanan">
-  <h2>Pesan Surat Online</h2>
-  <div class="card">
-    <p>Isi formulir ini, pesanan terkirim ke WA perangkat desa. Surat tinggal diambil di balai desa.</p>
-    <label>Nama lengkap</label>
-    <input id="nama" placeholder="Nama sesuai KTP">
-    <label>NIK</label>
-    <input id="nik" inputmode="numeric" placeholder="16 digit NIK">
-    <label>Jenis surat</label>
-    <select id="surat">
-      <option>Surat Keterangan Domisili</option>
-      <option>Surat Keterangan Usaha</option>
-      <option>Surat Keterangan Tidak Mampu</option>
-      <option>Surat Pengantar KTP / KK</option>
-      <option>Lainnya</option>
-    </select>
-    <label>Keperluan</label>
-    <textarea id="keperluan" rows="3" placeholder="Buat keperluan apa"></textarea>
-    <button onclick="kirimWA()">Kirim ke WhatsApp Desa</button>
-  </div>
-</section>
-
-<section id="transparansi">
-  <h2>Transparansi APBDes</h2>
-  <div class="card">
-    <span class="badge">DATA CONTOH, BUKAN DATA ASLI</span>
-    <p><b>Pembangunan jalan desa</b></p>
-    <div class="bar"><i style="width:70%"></i></div>
-    <p><b>Pemberdayaan masyarakat</b></p>
-    <div class="bar"><i style="width:45%"></i></div>
-    <p><b>Posyandu dan kesehatan</b></p>
-    <div class="bar"><i style="width:85%"></i></div>
-  </div>
-</section>
-
-<section id="kontak">
-  <h2>Kontak</h2>
-  <div class="card">
-    <p>🏛️ Balai Desa Wilanagara, Kecamatan Luragung, Kabupaten Kuningan</p>
-    <p>🕗 Senin-Jumat, 08.00-14.00 WIB</p>
-    <p>📱 WA Pelayanan: <b>08xx-xxxx-xxxx (contoh)</b></p>
-  </div>
-</section>
-
-<footer>Desa Wilanagara © 2026<br>Demo dibuat warga Wilanagara</footer>
-
-<script>
-function kirimWA(){
-  const nama=document.getElementById('nama').value.trim();
-  const nik=document.getElementById('nik').value.trim();
-  const surat=document.getElementById('surat').value;
-  const keperluan=document.getElementById('keperluan').value.trim();
-  if(!nama||!nik){alert('Nama dan NIK wajib diisi');return;}
-  const nomorWA='6281234567890'; // GANTI nomor WA desa
-  const teks=`Assalamualaikum, saya ${nama} (NIK ${nik}) mau pesan ${surat}. Keperluan: ${keperluan}`;
-  window.open('https://wa.me/'+nomorWA+'?text='+encodeURIComponent(teks),'_blank');
-}
-</script>
+<main>
+<div class="card kuwu">
+<h2>Kepala Desa</h2>
+<p>👨‍💼<br><b>Asep Sudiana, S.Kom</b><br>Kuwu Desa Wilanagara</p>
+</div>
+<div class="card">
+<h2>📢 Pengumuman</h2>
+<p>Selamat datang di website resmi Desa Wilanagara.</p>
+</div>
+<div class="card">
+<h2>👥 Perangkat Desa</h2>
+<p>Susunan perangkat desa menyusul.</p>
+</div>
+<div class="card">
+<h2>📍 Alamat</h2>
+<p>Kantor Kepala Desa Wilanagara, Kecamatan Luragung, Kabupaten Kuningan, Jawa Barat.</p>
+</div>
+</main>
+<footer>Desa Wilanagara • Luragung • Kuningan</footer>
 </body>
 </html>
